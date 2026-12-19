@@ -64,6 +64,16 @@ ellipse(545,265,105,42,[205,128,60],0.18);ellipse(620,282,55,22,[190,112,54],0.3
 for(let i=0;i<4;i++)line(255+i*62,155+i*10,310+i*62,200+i*10,11,[255,226,170]);
 // steam hearts / curls
 for(let s=0;s<3;s++){const bx=300+s*130;for(let t=0;t<70;t++){const x=bx+Math.sin(t/11+s)*18,y=105-t;blend(x,y,255,255,255,0.55);blend(x+4,y,255,255,255,0.35);}}
+// revision: clearer comic story — flour handprint, drooping dough drip, proud sparkles
+ellipse(505,735,30,36,[255,255,255]);
+for(let i=0;i<4;i++)ellipse(478+i*18,692-(i%2)*8,9,20,[255,255,255],-0.25+i*0.16);
+ellipse(655,300,20,34,[205,128,60]);circle(655,338,15,[205,128,60]);
+line(240,250,300,285,7,[196,118,54]);line(330,140,380,180,7,[196,118,54]);
+for(const [sx,sy] of [[150,430],[700,400],[760,250],[120,560]]){
+  line(sx-22,sy,sx+22,sy,7,[255,205,92]);line(sx,sy-22,sx,sy+22,7,[255,205,92]);
+  line(sx-15,sy-15,sx+15,sy+15,5,[255,225,140]);line(sx+15,sy-15,sx-15,sy+15,5,[255,225,140]);
+}
+ellipse(320,900,70,20,[255,248,232]);ellipse(585,880,58,17,[255,248,232]);
 // flour dust everywhere on robot + air
 for(let i=0;i<2600;i++){const x=rnd()*W,y=rnd()*H;if(rnd()<0.7)blend(x,y,255,252,240,0.5);}
 for(let i=0;i<500;i++){const x=285+rnd()*300,y=180+rnd()*620;blend(x,y,255,255,255,0.75);}
