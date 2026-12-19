@@ -30,6 +30,11 @@ rrect(90,700,620,42,16,[146,92,54]);rect(130,742,34,120,[118,72,42]);rect(620,74
 // flour sack + bowl on counter
 rrect(120,610,110,96,18,[246,232,200]);ellipse(175,628,48,20,[255,252,240]);rect(145,655,60,34,[210,140,90]);
 ellipse(640,690,78,26,[110,170,190]);ellipse(640,682,66,18,[255,250,235]);
+// warm oven glow halo behind the robot (translucent, so the kitchen shows through)
+for(let r=340;r>120;r-=14)for(let a=0;a<Math.PI*2;a+=0.004)blend(440+Math.cos(a)*r,560+Math.sin(a)*r*0.92,255,178,96,0.10);
+for(let r=260;r>120;r-=14)for(let a=0;a<Math.PI*2;a+=0.004)blend(440+Math.cos(a)*r,560+Math.sin(a)*r*0.92,255,205,130,0.08);
+// small proud heart floating above the loaf
+circle(668,118,17,[244,114,140]);circle(696,118,17,[244,114,140]);tri(652,126,712,126,682,168,[244,114,140]);
 // robot shadow
 ellipse(430,905,230,36,[120,72,44]);
 // legs / feet (one foot lifted, proud)
